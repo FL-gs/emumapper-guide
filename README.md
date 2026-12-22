@@ -65,7 +65,7 @@ A few tips, then **A** opens the main screen. You can connect your controllers.
 ## Everyday use
 
 > [!IMPORTANT]
-> Turn on your controllers **before** starting the game. Most emulators only read their controllers when a game starts.
+> Turn on your controllers **before** starting the game. Most emulators only read their controllers when a game starts. DuckStation and NetherSX2 are the exception: a controller they already know can be turned on at any time.
 
 **Who is Player 1?**
 
@@ -93,8 +93,8 @@ A few tips, then **A** opens the main screen. You can connect your controllers.
 | **Lemon** | Switch | Works from the next game launch | |
 | **Hokkaido** | Switch 2 | Works from the next game launch | The Nightly version is not supported yet |
 | **Dolphin** | GameCube | Not supported: turn it on before the game | GameCube controllers only, not Wii |
-| **DuckStation** | PS1 | Works if EmuMapper already knew the controller when the game started (not tested yet) | `.chd` games, [needs a games folder](#duckstation-and-nethersx2) |
-| **NetherSX2** | PS2 | Works if EmuMapper already knew the controller when the game started | `.iso` games, [needs a games folder](#duckstation-and-nethersx2) |
+| **DuckStation** | PS1 | Works right away if the controller has already been connected once with EmuMapper. A brand new one works from the next game launch | `.chd` games, [needs a games folder](#duckstation-and-nethersx2) |
+| **NetherSX2** | PS2 | Works right away if the controller has already been connected once with EmuMapper. A brand new one works from the next game launch | `.iso` games, [needs a games folder](#duckstation-and-nethersx2) |
 
 ### Eden stable and Citron
 
