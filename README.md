@@ -1,11 +1,5 @@
 # EmuMapper guide
 
-EmuMapper sets up the controllers of your emulators for you. When a controller connects or disconnects, it writes who is Player 1, Player 2 and so on, with their buttons, into each emulator's settings.
-
-It is made for Android handhelds (AYN, Retroid…) that you also play docked, with external controllers.
-
-<img src="images/main.png" width="700" alt="Main screen with one controller"/>
-
 **Contents**
 
 - [Before you start](#before-you-start)
@@ -14,44 +8,61 @@ It is made for Android handhelds (AYN, Retroid…) that you also play docked, wi
 - [Emulators](#emulators)
 - [Settings](#settings)
 - [Something doesn't work](#something-doesnt-work)
-- [Testing on a new console](#testing-on-a-new-console)
 
 ---
 
 ## Before you start
 
-1. **Open each emulator once**, then close it. EmuMapper edits the settings file the emulator creates on its first launch.
-2. **Turn off your external controllers** for the first launch, so EmuMapper can recognise the console's own controls.
-3. EmuMapper is used **with a controller**, not with the touchscreen: D-pad to move, **A** to confirm, **B** to go back.
+- **Open each emulator once**, then close it. EmuMapper edits the settings file the emulator creates on its first launch.
+- EmuMapper is used **with a controller**, not with the touchscreen: D-pad to move, **A** to confirm, **B** to go back.
 
 ---
 
 ## First launch
 
-### 1. Choose your emulators
+### 1. Welcome
 
-Every supported emulator installed on the console is listed and already enabled. Turn off the ones you don't want EmuMapper to touch.
+<img src="images/first_welcome.png" width="600" alt="Welcome page"/>
 
-### 2. Choose your games folders
+A short presentation of the app. Press **A** to continue.
 
-This page only appears if DuckStation or NetherSX2 is enabled. Select the folder that holds the games of each one. [Why it is needed](#duckstation-and-nethersx2).
+### 2. Choose your emulators
 
-### 3. Confirm the built-in controller
+<img src="images/first_emulators.png" width="600" alt="Emulator choice"/>
 
-EmuMapper needs to know which controller is the console itself.
+Every supported emulator installed on the console is listed and already enabled. To turn one off, press **right** to reach the list, then **A** on the emulator. EmuMapper never writes to an emulator that is off.
 
-- **Known console**: it is proposed right away. Press **A** to confirm.
-- **Other console**: press any button **on the console**, not on an external controller, then confirm.
+### 3. Choose your games folders
 
-If you pick the wrong one, change it later in **Settings › General › Built-In Controllers**.
+<img src="images/first_games.png" width="600" alt="Games folder choice"/>
+
+This page only appears if DuckStation or NetherSX2 is enabled. Select the folder that holds the games of each one: without it, your controllers won't work in their games. [Why it is needed](#duckstation-and-nethersx2).
+
+You can also skip this page and choose the folders later in **Settings › Emulators**.
+
+### 4. Confirm the built-in controller
+
+EmuMapper needs to know which controller is the console itself. If it knows your console, it recognises it by itself:
+
+<img src="images/first_confirm.png" width="600" alt="Built-in controller recognised"/>
+
+Press **A** to confirm.
+
+If it doesn't know your console, it asks you to press a button:
+
+<img src="images/first_press.png" width="600" alt="Waiting for a button of the console"/>
+
+Press any button **on the console itself**, then confirm. You can change it later in **Settings › General › Built-In Controllers**.
+
+### 5. Ready
+
+<img src="images/first_ready.png" width="600" alt="Last page with quick help"/>
+
+A few tips, then **A** opens the main screen. You can connect your controllers.
 
 ---
 
 ## Everyday use
-
-1. Turn on your controllers.
-2. Wait for the check on EmuMapper's main screen, or a couple of seconds if EmuMapper is in the background.
-3. Start your game.
 
 > [!IMPORTANT]
 > Turn on your controllers **before** starting the game. Most emulators only read their controllers when a game starts.
@@ -77,11 +88,11 @@ If you pick the wrong one, change it later in **Settings › General › Built-I
 | Emulator | System | Controller turned on during a game | Good to know |
 |---|---|---|---|
 | **Eden Nightly** | Switch | Works from the next game launch | Recommended over Eden stable |
-| **Eden** (stable) | Switch | Needs a restart of Eden | [Can undo EmuMapper's changes](#eden-stable-and-citron) |
+| **Eden** (stable) | Switch | Needs a restart of Eden | [Turn on your controllers before opening it](#eden-stable-and-citron) |
 | **Citron** | Switch | Probably like Eden stable, not tested yet | [Same advice as Eden stable](#eden-stable-and-citron) |
 | **Lemon** | Switch | Works from the next game launch | |
 | **Hokkaido** | Switch 2 | Works from the next game launch | The Nightly version is not supported yet |
-| **Dolphin** | GameCube | Needs the [steps below](#dolphin) | GameCube controllers only, not Wii |
+| **Dolphin** | GameCube | Not supported: turn it on before the game | GameCube controllers only, not Wii |
 | **DuckStation** | PS1 | Works if EmuMapper already knew the controller when the game started (not tested yet) | `.chd` games, [needs a games folder](#duckstation-and-nethersx2) |
 | **NetherSX2** | PS2 | Works if EmuMapper already knew the controller when the game started | `.iso` games, [needs a games folder](#duckstation-and-nethersx2) |
 
@@ -95,24 +106,14 @@ Eden stable reads its controllers once, when the app starts. When you leave a ga
 
 Citron has not been tested on this point, but it should behave the same way.
 
-### Dolphin
-
-Dolphin also saves its old controllers again when you leave a game. If you turned on a controller during a game:
-
-1. Leave the game.
-2. Turn the controller off and on again, so EmuMapper writes again.
-3. Start the game.
-
-**Select** is used as the GameCube **Z** button.
-
 ### DuckStation and NetherSX2
 
 These two emulators don't let other apps change their main controller settings. EmuMapper creates a controller profile named `emumapper` and links each of your games to it. That is why it needs your games folder.
 
-- Supported games: **`.chd`** for DuckStation, **`.iso`** for NetherSX2. Other formats are ignored.
+- Supported games: **`.chd`** for DuckStation, **`.iso`** for NetherSX2. Other formats are not supported yet.
 - **Two players**: Player 1 on the first port, every other controller on the second.
 - A game you already linked to another profile is left alone.
-- After adding games to the folder, select the folder again, or connect a controller, to link them.
+- Games you add to the folder later are linked by themselves, the next time a controller connects.
 
 ### Not supported
 
@@ -194,16 +195,3 @@ Sends or saves a [report](#send-a-report) when something goes wrong.
 The report holds the state of the console, controllers and emulators, and EmuMapper's log. **Save a report** makes a file instead, if you prefer to send it yourself.
 
 Contact: **fl.gs** on Discord.
-
----
-
-## Testing on a new console
-
-EmuMapper is developed on an AYN Odin 2 Portal. If you test it on another console, thank you! This is what helps most:
-
-1. Do the [first launch](#first-launch) with external controllers off, then send a **first report**. Write the name of your console in it.
-2. Turn on an external controller, check that it becomes Player 1, then send a **second report**.
-3. Start a game in each emulator you use. Does the controller work?
-4. Take a screenshot of the main screen.
-
-**On a dual-screen console such as the AYN Thor**, please also say which screen EmuMapper opens on, and if anything looks cut off.
