@@ -102,7 +102,8 @@ Eden stable reads its controllers once, when the app starts. When you leave a ga
 
 - Turn on your controllers **before opening Eden**.
 - If they still don't work, fully close Eden: **Android settings › Apps › Eden › Force stop**. Then turn the controller off and on again, so EmuMapper writes again, and start your game.
-- Better: use **Eden Nightly**, which reads its controllers again at each game launch.
+- Better: use **Eden Nightly** or **Lemon**, which read their controllers again at each game launch.
+- Using **ES-DE** also helps. The Android launcher can start Eden in the background before you open it, with the old controllers. Starting your games from ES-DE avoids this, as long as you don't go back to the Android launcher.
 
 Citron has not been tested on this point, but it should behave the same way.
 
