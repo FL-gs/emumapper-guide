@@ -13,8 +13,7 @@
 
 ## Before you start
 
-- **Open each emulator once**, then close it. EmuMapper edits the settings file the emulator creates on its first launch.
-- EmuMapper is used **with a controller**, not with the touchscreen: D-pad to move, **A** to confirm, **B** to go back.
+EmuMapper is used **with a controller**, not with the touchscreen: D-pad to move, **A** to confirm, **B** to go back.
 
 ---
 
