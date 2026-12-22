@@ -88,7 +88,7 @@ A few tips, then **A** opens the main screen. You can connect your controllers.
 | Emulator | System | Controller turned on during a game | Good to know |
 |---|---|---|---|
 | **Eden Nightly** | Switch | Works from the next game launch | Recommended over Eden stable |
-| **Eden** (stable) | Switch | Needs a restart of Eden | [Turn on your controllers before opening it](#eden-stable-and-citron) |
+| **Eden** (stable) | Switch | Needs a restart of Eden | [Controllers are sometimes only recognised after a full restart of Eden](#eden-stable-and-citron) |
 | **Citron** | Switch | Probably like Eden stable, not tested yet | [Same advice as Eden stable](#eden-stable-and-citron) |
 | **Lemon** | Switch | Works from the next game launch | |
 | **Hokkaido** | Switch 2 | Works from the next game launch | The Nightly version is not supported yet |
